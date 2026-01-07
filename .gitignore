@@ -1,0 +1,20 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# PyTorch model checkpoints (optional - keep if you want to version models)
+# *.pth
+
+# VS Code settings
+.vscode/
+
+# files
+sstcn_attention_model.py
+vsl-sstcn-attention.ipynb
